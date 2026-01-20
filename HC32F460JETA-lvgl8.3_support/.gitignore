@@ -1,0 +1,67 @@
+# Keil MDK Build Output Files
+**/output/
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.htm
+*.lnp
+*.axf
+*.hex
+*.bin
+*.elf
+
+# Keil MDK User Configuration Files (user-specific)
+*.uvoptx
+*.uvguix.*
+*.uvguix
+
+# Keil MDK Debug Files
+*.jlink
+*.flash
+*.board
+
+# Keil MDK Backup Files
+*.bak
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.build_log.*
+
+# JLink Log Files
+JLinkLog.txt
+JLinkSettings.ini
+
+# Compiled Libraries (if any)
+*.a
+*.lib
+
+# Object Files
+*.obj
+
+# Preprocessed Source
+*.i
+*.ii
+
+# Dependency Files
+*.depend
+
+# Note: The following files are kept in the repository:
+# - Source files (*.c, *.h, *.s)
+# - Project files (*.uvprojx)
+# - Linker scripts (*.ld, *.icf, *.sct)
+# - Flash algorithms (*.FLM)
+# - Debug description files (*.ddf)
